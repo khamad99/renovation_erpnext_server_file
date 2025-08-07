@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include renovation_erpnext *.css
+recursive-include renovation_erpnext *.csv
+recursive-include renovation_erpnext *.html
+recursive-include renovation_erpnext *.ico
+recursive-include renovation_erpnext *.js
+recursive-include renovation_erpnext *.json
+recursive-include renovation_erpnext *.md
+recursive-include renovation_erpnext *.png
+recursive-include renovation_erpnext *.py
+recursive-include renovation_erpnext *.svg
+recursive-include renovation_erpnext *.txt
+recursive-exclude renovation_erpnext *.pyc

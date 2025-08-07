@@ -1,0 +1,224 @@
+[
+ {
+  "docstatus": 0, 
+  "doctype": "Renovation Report", 
+  "filters": [
+   {
+    "default_value": "eval:core.defaults.company", 
+    "fieldname": "company", 
+    "fieldtype": "Link", 
+    "label": "Company", 
+    "options": "Company", 
+    "parent": "Stock Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 1
+   }, 
+   {
+    "default_value": "eval:core.utils.datetime.addMonths(core.utils.datetime.getToday(), -1)", 
+    "fieldname": "from_date", 
+    "fieldtype": "Date", 
+    "label": "From Date", 
+    "options": null, 
+    "parent": "Stock Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 1
+   }, 
+   {
+    "default_value": "eval:core.utils.datetime.getToday()", 
+    "fieldname": "to_date", 
+    "fieldtype": "Date", 
+    "label": "To Date", 
+    "options": null, 
+    "parent": "Stock Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 1
+   }, 
+   {
+    "default_value": null, 
+    "fieldname": "warehouse", 
+    "fieldtype": "Link", 
+    "label": "Warehouse", 
+    "options": "Warehouse", 
+    "parent": "Stock Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 0
+   }, 
+   {
+    "default_value": null, 
+    "fieldname": "item", 
+    "fieldtype": "Link", 
+    "label": "Item", 
+    "options": "Item", 
+    "parent": "Stock Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 0
+   }, 
+   {
+    "default_value": null, 
+    "fieldname": "item_group", 
+    "fieldtype": "Link", 
+    "label": "Item Group", 
+    "options": "Item Group", 
+    "parent": "Stock Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 0
+   }, 
+   {
+    "default_value": null, 
+    "fieldname": "batch_no", 
+    "fieldtype": "Link", 
+    "label": "Batch No", 
+    "options": "Batch", 
+    "parent": "Stock Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 0
+   }, 
+   {
+    "default_value": null, 
+    "fieldname": "brand", 
+    "fieldtype": "Link", 
+    "label": "Brand", 
+    "options": "Brand", 
+    "parent": "Stock Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 0
+   }, 
+   {
+    "default_value": null, 
+    "fieldname": "voucher_no", 
+    "fieldtype": "Data", 
+    "label": "Voucher #", 
+    "options": null, 
+    "parent": "Stock Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 0
+   }, 
+   {
+    "default_value": null, 
+    "fieldname": "project", 
+    "fieldtype": "Link", 
+    "label": "Project", 
+    "options": "Project", 
+    "parent": "Stock Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 0
+   }
+  ], 
+  "modified": "2018-12-04 21:19:14.651016", 
+  "name": "Stock Ledger", 
+  "parent": null, 
+  "parentfield": null, 
+  "parenttype": null, 
+  "report": "Stock Ledger"
+ }, 
+ {
+  "docstatus": 0, 
+  "doctype": "Renovation Report", 
+  "filters": [
+   {
+    "default_value": "eval:core.defaults.company", 
+    "fieldname": "company", 
+    "fieldtype": "Link", 
+    "label": "Company", 
+    "options": "Company", 
+    "parent": "General Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 1
+   }, 
+   {
+    "default_value": "eval:core.utils.datetime.addMonths(core.utils.datetime.getToday(), -1)", 
+    "fieldname": "from_date", 
+    "fieldtype": "Date", 
+    "label": "From Date", 
+    "options": null, 
+    "parent": "General Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 1
+   }, 
+   {
+    "default_value": "eval:core.utils.datetime.getToday()", 
+    "fieldname": "to_date", 
+    "fieldtype": "Date", 
+    "label": "To Date", 
+    "options": null, 
+    "parent": "General Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 1
+   }, 
+   {
+    "default_value": null, 
+    "fieldname": "account", 
+    "fieldtype": "Link", 
+    "label": "Account", 
+    "options": "Account", 
+    "parent": "General Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 0
+   }, 
+   {
+    "default_value": null, 
+    "fieldname": "voucher_no", 
+    "fieldtype": "Data", 
+    "label": "Voucher #", 
+    "options": null, 
+    "parent": "General Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 0
+   }, 
+   {
+    "default_value": null, 
+    "fieldname": "party_type", 
+    "fieldtype": "Link", 
+    "label": "Party Type", 
+    "options": "Party Type", 
+    "parent": "General Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 0
+   }, 
+   {
+    "default_value": null, 
+    "fieldname": "party", 
+    "fieldtype": "Dynamic Link", 
+    "label": "Party", 
+    "options": "party_type", 
+    "parent": "General Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 0
+   }, 
+   {
+    "default_value": null, 
+    "fieldname": "group_by_voucher", 
+    "fieldtype": "Check", 
+    "label": "Group by Voucher", 
+    "options": null, 
+    "parent": "General Ledger", 
+    "parentfield": "filters", 
+    "parenttype": "Renovation Report", 
+    "reqd": 0
+   }
+  ], 
+  "modified": "2018-12-04 21:16:07.155480", 
+  "name": "General Ledger", 
+  "parent": null, 
+  "parentfield": null, 
+  "parenttype": null, 
+  "report": "General Ledger"
+ }
+]

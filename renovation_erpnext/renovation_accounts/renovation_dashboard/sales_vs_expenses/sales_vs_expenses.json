@@ -1,0 +1,47 @@
+{
+ "creation": "2019-06-30 08:54:20.268415", 
+ "docstatus": 0, 
+ "doctype": "Renovation Dashboard", 
+ "enable": 1, 
+ "exc_type": "cmd", 
+ "idx": 0, 
+ "is_standard": "Yes", 
+ "modified": "2019-06-30 10:23:12.109684", 
+ "modified_by": "Administrator", 
+ "module": "Renovation Accounts", 
+ "name": "Sales vs Expenses", 
+ "owner": "Administrator", 
+ "params": [
+  {
+   "default_value": "", 
+   "label": "From Date", 
+   "param": "from_date", 
+   "type": "Date"
+  }, 
+  {
+   "default_value": "", 
+   "label": "To Date", 
+   "param": "to_date", 
+   "type": "Date"
+  }
+ ], 
+ "purge_cache": [
+  {
+   "link_doctype": "Sales Invoice"
+  }, 
+  {
+   "link_doctype": "Expense Entry"
+  }
+ ], 
+ "roles": [
+  {
+   "role": "Accounts Manager"
+  }, 
+  {
+   "role": "Accounts User"
+  }
+ ], 
+ "subtitle": "Your sales vs expense details in the given period", 
+ "title": "Sales vs Expenses", 
+ "type": "pie"
+}

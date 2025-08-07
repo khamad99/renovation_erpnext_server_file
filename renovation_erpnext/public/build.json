@@ -1,0 +1,6 @@
+{
+    "js/renovation_erpnext.js": [
+        "public/js/perm.js",
+        "public/js/upload.js"
+    ]
+}

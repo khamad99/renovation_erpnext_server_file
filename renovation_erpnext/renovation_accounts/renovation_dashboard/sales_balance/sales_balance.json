@@ -1,0 +1,23 @@
+{
+ "creation": "2019-01-23 19:59:18.519639",
+ "docstatus": 0,
+ "doctype": "Renovation Dashboard",
+ "enable": 1,
+ "exc_type": "cmd",
+ "idx": 0,
+ "is_standard": "Yes",
+ "modified": "2019-04-14 15:33:36.890239",
+ "modified_by": "Administrator",
+ "module": "Renovation Accounts",
+ "name": "Sales Balance",
+ "owner": "Administrator",
+ "parms": [],
+ "roles": [
+  {
+   "role": "Accounts Manager"
+  }
+ ],
+ "subtitle": "Change Example",
+ "title": "Sales Balance",
+ "type": "change"
+}

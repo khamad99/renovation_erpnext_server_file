@@ -1,0 +1,5 @@
+renovation_erpnext.patches.v0_6.check_renovation_core_installed
+renovation_erpnext.patches.v0_6.correct_root_outlet_name
+renovation_erpnext.patches.v0_6.change_typeo_for_old_outlet
+renovation_erpnext.patches.v0_6.delete_notification_log
+renovation_erpnext.patches.v0_6.add_price_in_template
